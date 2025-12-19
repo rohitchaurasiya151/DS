@@ -7,7 +7,7 @@
 
 #include <iostream>
 
-#include "array_example/level_1/Average.h"
+#include "array_example/level_1/LasrgestSmalest.h"
 
 using namespace std;
 
@@ -28,8 +28,12 @@ int main(int argc, const char * argv[]) {
 //    sumOfElement.sumOfElements();
     
 //    //Average
-    Average av;
-    av.averageOfElement();
+//    Average av;
+//    av.averageOfElement();
+    
+      //Largest and smalles
+    LargestSmalest ls;
+    ls.findLargestAndSmalest();
     
     
     
