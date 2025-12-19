@@ -7,7 +7,7 @@
 
 #include <iostream>
 
-#include "array_example/level_1/LasrgestSmalest.h"
+#include "array_example/level_1/EvenOddCount.h"
 
 using namespace std;
 
@@ -32,8 +32,11 @@ int main(int argc, const char * argv[]) {
 //    av.averageOfElement();
     
       //Largest and smalles
-    LargestSmalest ls;
-    ls.findLargestAndSmalest();
+//    LargestSmalest ls;
+//    ls.findLargestAndSmalest();
+    //EvenOdd count
+    EvenOddCount count;
+    count.findEvenOddCount();
     
     
     
