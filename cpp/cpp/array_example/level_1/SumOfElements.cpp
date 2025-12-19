@@ -6,23 +6,17 @@
 //
 
 #include <iostream>
-#include "1.cpp"
+#include "SumOfElements.h"
 using namespace std;
 
-class SumOfElements{
-public:
-    int i;
-    int sum;
-    NIntegerList nNumber;
-    
-    void input(){
+    void SumOfElements:: input(){
         nNumber.takeInput();
     }
     
-    void sumOfElements(){
+    void SumOfElements:: sumOfElements(){
         for(i=0;i<nNumber.n;i++){
             sum+=nNumber.numbers[i];
         }
         cout<<"Sum of All Elements:"<<sum<<endl;
     }
-};
+

@@ -7,8 +7,31 @@
 
 #include <iostream>
 
+#include "array_example/level_1/Average.h"
+
+using namespace std;
+
 int main(int argc, const char * argv[]) {
-    // insert code here...
-    std::cout << "Hello, World!\n";
+    //calculator example
+//    Calculator calc;
+//    cout << calc.add(5, 3) << endl;
+//    cout << calc.subtract(10, 4) << endl;
+    
+    //N integer Example
+//    NIntegerList nNumber;
+//    nNumber.takeInput();
+//    nNumber.displayNumbers();
+
+    // Sum of all elements
+//    SumOfElements sumOfElement;
+//    sumOfElement.input();
+//    sumOfElement.sumOfElements();
+    
+//    //Average
+    Average av;
+    av.averageOfElement();
+    
+    
+    
     return EXIT_SUCCESS;
 }

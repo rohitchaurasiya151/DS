@@ -5,14 +5,10 @@
 //  Created by Rohit Chaurasiya on 19/12/25.
 //
 #include <iostream>
+#include "NIntegerList.h"
 using namespace std;
-class NIntegerList{
-public:
-    int n;
-    int* numbers;
-    int row;
-    
-    void takeInput(){
+
+void NIntegerList:: takeInput(){
         cout<<"Enter N:";
         cin>>n;
         
@@ -23,13 +19,10 @@ public:
             cin>>numbers[row];
         }
     }
-    void displayNumbers(){
+void NIntegerList:: displayNumbers(){
         for(row = 0;row<n;row++){
             cout<<numbers[row]<<endl;
         }
     }
     
-//    ~NIntegerList(){
-//        delete[] numbers; //clear memory
-//    }
-};
+
