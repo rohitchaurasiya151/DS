@@ -7,7 +7,7 @@
 
 #include <iostream>
 
-#include "array_example/level_1/PositiveNegativeZero.h"
+#include "array_example/level_1/CopyArray.h"
 
 using namespace std;
 
@@ -40,9 +40,15 @@ int main(int argc, const char * argv[]) {
 //    count.findEvenOddCount();
     
     //PositiveNegativeZero Count example
-    PositiveNegativeZero obj;
-    obj.inputElements();
-    obj.findPositiveNegativeZeroElement();
+//    PositiveNegativeZero obj;
+//    obj.inputElements();
+//    obj.findPositiveNegativeZeroElement();
+   
+    //Copy array example
+//    CopyArray obj;
+//    obj.input();
+//    obj.copyArray();
+//    obj.displayArray();
     
     
     
