@@ -7,7 +7,7 @@
 
 #include <iostream>
 
-#include "array_example/level_1/ReverseArray.h"
+#include "array_example/level_1/LinearSearch.h"
 
 using namespace std;
 
@@ -51,13 +51,16 @@ int main(int argc, const char * argv[]) {
 //    obj.displayArray();
     
     //reverse array
-    ReverseArray obj;
+//    ReverseArray obj;
+//    obj.input();
+//    obj.displayArray();
+//    obj.reverseArray();
+//    obj.displayReverseArray();
+    
+    //search elements in the array
+    LinearSearch obj;
     obj.input();
-    obj.displayArray();
-    obj.reverseArray();
-    obj.displayReverseArray();
-    
-    
-    
+    obj.takeInputForSearch();
+    obj.searchElementFromArray();
     return EXIT_SUCCESS;
 }
