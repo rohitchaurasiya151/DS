@@ -7,7 +7,7 @@
 
 #include <iostream>
 
-#include "array_example/level_1/EvenOddCount.h"
+#include "array_example/level_1/PositiveNegativeZero.h"
 
 using namespace std;
 
@@ -34,9 +34,15 @@ int main(int argc, const char * argv[]) {
       //Largest and smalles
 //    LargestSmalest ls;
 //    ls.findLargestAndSmalest();
-    //EvenOdd count
-    EvenOddCount count;
-    count.findEvenOddCount();
+    
+      //EvenOdd count
+//    EvenOddCount count;
+//    count.findEvenOddCount();
+    
+    //PositiveNegativeZero Count example
+    PositiveNegativeZero obj;
+    obj.inputElements();
+    obj.findPositiveNegativeZeroElement();
     
     
     
