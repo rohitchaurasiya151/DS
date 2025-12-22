@@ -7,7 +7,7 @@
 
 #include <iostream>
 
-#include "array_example/level_1/CopyArray.h"
+#include "array_example/level_1/ReverseArray.h"
 
 using namespace std;
 
@@ -49,6 +49,13 @@ int main(int argc, const char * argv[]) {
 //    obj.input();
 //    obj.copyArray();
 //    obj.displayArray();
+    
+    //reverse array
+    ReverseArray obj;
+    obj.input();
+    obj.displayArray();
+    obj.reverseArray();
+    obj.displayReverseArray();
     
     
     
